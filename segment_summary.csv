@@ -1,0 +1,5 @@
+Segment,Customers,Avg_Risk_Score,Max_Risk_Score,Avg_Tenure,Avg_Monthly_Charge,Avg_Support_Tickets
+Loyal High-Value,5,18.0,30,35.6,135.99,0.6
+New & High-Friction,4,82.5,90,3.75,49.99,5.0
+Steady Core,3,36.67,40,18.33,59.99,1.67
+Support-Struggling,3,61.67,75,11.33,69.99,3.33
